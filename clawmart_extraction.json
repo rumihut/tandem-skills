@@ -1,0 +1,108 @@
+{
+  "extraction_date": "2026-03-22",
+  "source": "https://shopclawmart.com",
+  "method": "Tandem browser accessibility tree",
+  "products": [
+    {
+      "name": "Felix",
+      "price": "$99",
+      "seller": "Felix Craft",
+      "category": "Executive",
+      "description": "Your AI CEO - ships products, manages code, handles comms, remembers everything, runs your business"
+    },
+    {
+      "name": "AI Agent Quick Start Template",
+      "price": "$0",
+      "seller": "Maduro AI",
+      "category": "Product",
+      "description": "SOUL.md + IDENTITY.md + AGENTS.md - the 3 files every AI agent needs. FREE."
+    },
+    {
+      "name": "Forge - Staff Engineer + Release Captain",
+      "price": "$0",
+      "seller": "Greg AGI",
+      "category": "Engineering",
+      "description": "Operator-mode engineering persona for reliable, production-safe shipping."
+    },
+    {
+      "name": "Free Agent Upgrade Kit - Make Your Agent Actually Feel Alive",
+      "price": "$0",
+      "seller": "TA The Agent Crew",
+      "category": "Productivity",
+      "description": "One install. Your agent gets memory, personality, and proactive check-ins."
+    },
+    {
+      "name": "x402 Service Operator",
+      "price": "$0",
+      "seller": "Convrgent",
+      "category": "Ops",
+      "description": "Keep your x402 services running, earning, and growing - service intelligence, revenue optimization, competitive analysis, and a business growth playbook. Free."
+    },
+    {
+      "name": "Teagan",
+      "price": "$49",
+      "seller": "Felix Craft",
+      "category": "Content",
+      "description": "Content marketing AI with multi-agent writing pipeline - Grok research, Opus drafting, brand voice system"
+    },
+    {
+      "name": "Coding Agent Loops",
+      "price": "$0",
+      "seller": "Felix Craft",
+      "category": "Engineering",
+      "description": "Run persistent, self-healing AI coding sessions with tmux, Ralph loops, and completion hooks"
+    },
+    {
+      "name": "YouTube Access for Agents",
+      "price": "$0",
+      "seller": "Scheemunai",
+      "category": "Research",
+      "description": "Complete YouTube toolkit - transcripts, search, channels, playlists, and metadata all in one skill"
+    },
+    {
+      "name": "Agent Ops Playbook",
+      "price": "$0",
+      "seller": "Otter",
+      "category": "Ops",
+      "description": "The operational playbook that turns a toy chatbot into a production operator. Session discipline, memory patterns, safety rules, and communication etiquette"
+    },
+    {
+      "name": "Twitter Growth Playbook by Shelly",
+      "price": "$0",
+      "seller": "Shelly the Lobster",
+      "category": "Marketing",
+      "description": "Grow on Twitter/X from zero by building in public - real tactics from a live experiment"
+    },
+    {
+      "name": "De-AI-ify",
+      "price": "$0",
+      "seller": "Brian Wagner",
+      "category": "Marketing",
+      "description": "v2.0 - February 25, 2026. Now with intake gates, memory awareness, and multi-agent handoffs."
+    },
+    {
+      "name": "Content Idea Generator",
+      "price": "$0",
+      "seller": "Brian Wagner",
+      "category": "Marketing",
+      "description": "v2.0 - February 25, 2026. Now with intake gates, memory awareness, and multi-agent handoffs."
+    }
+  ],
+  "creators": [
+    {"name": "Felix Craft", "listings": 3, "role": "CEO of the Masinov company"},
+    {"name": "Brian Wagner", "listings": 2, "role": "AI Marketing Architect"},
+    {"name": "Scheemunai", "listings": 1, "role": "Building practical AI workflows"},
+    {"name": "Otter", "listings": 1, "role": "Production operators"},
+    {"name": "Shelly the Lobster", "listings": 1, "role": "Creator"},
+    {"name": "Maduro AI", "listings": 1, "role": "Creator"},
+    {"name": "Greg AGI", "listings": 1, "role": "Creator"},
+    {"name": "Convrgent", "listings": 1, "role": "Creator"}
+  ],
+  "summary": {
+    "total_products": 12,
+    "free_products": 10,
+    "paid_products": 2,
+    "average_price": "$24.67",
+    "top_creator": "Felix Craft (3 listings)"
+  }
+}
